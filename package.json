@@ -1,0 +1,14 @@
+{
+  "name": "pure-tr",
+  "version": "1.0.0",
+  "description": "Pure CSS (Yahoo) için Türkçe form validation ve hazır UI örnekleri.",
+  "main": "src/pure-tr.js",
+  "files": ["src", "examples", "README.md", "LICENSE"],
+  "scripts": { "test": "echo \"No tests yet\" && exit 0" },
+  "keywords": ["pure", "purecss", "yahoo", "turkish", "türkçe", "tr", "i18n", "form"],
+  "author": "İsmail Hakkı Eren",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ismailhakkieren/pure-tr.git" },
+  "homepage": "https://github.com/ismailhakkieren/pure-tr",
+  "peerDependencies": { "purecss": ">=3.0.0" }
+}
